@@ -1,0 +1,185 @@
+/*  ANCHOS EN PIXELES SEGUN DISPOSITIVO
+  // Extra small screen / phone
+  xs: 0,
+  // Small screen / phone
+  sm: 576px,
+  // Medium screen / tablet
+  md: 768px,
+  // Large screen / desktop
+  lg: 992px,
+  // Extra large screen / wide desktop
+  xl: 1200px
+*/
+
+@media (min-width: 992px)
+{
+  .sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 100; /* Behind the navbar */
+    padding: 0; /* Height of navbar */
+    box-shadow: inset -1px 0 0 rgba(0, 0, 0, .1);
+  }
+
+  .sidebar-sticky {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 50px; 
+    height: calc(100vh - 50px);
+    padding-top: .5rem;
+    overflow-x: hidden;
+    overflow-y: auto; /* Scrollable contents if viewport is shorter than content. */
+  }
+}
+
+.agua {
+  background-color: #00c6ff;
+}
+
+
+/* Switch 4 Specific Style Start */
+
+.box_4{
+	background: rgb(255, 255, 255);
+}
+
+.input_wrapper{
+  width: 80px;
+  height: 20px;
+  position: relative;
+  cursor: pointer;
+  margin: auto;
+  display:block;
+}
+
+.input_wrapper input[type="checkbox"]{
+  width: 80px;
+  height: 30px;
+  cursor: pointer;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  background: #cacaca;
+  border-radius: 4px;
+  position: relative;
+  outline: 0;
+  -webkit-transition: all .2s;
+  transition: all .2s;
+}
+
+.input_wrapper input[type="checkbox"]:after{
+  position: absolute;
+  content: "";
+  top: 3px;
+  left: 3px;
+  width: 34px;
+  height: 24px;
+  background: #dad9d9;
+  z-index: 2;
+  border-radius: 2px;
+  -webkit-transition: all .35s;
+  transition: all .35s;
+}
+
+.input_wrapper svg{
+  position: absolute;
+  top: 50%;
+  -webkit-transform-origin: 50% 50%;
+          transform-origin: 50% 50%;
+  fill: #fff;
+  -webkit-transition: all .35s;
+  transition: all .35s;
+  z-index: 1;
+}
+
+.input_wrapper .is_checked{
+  width: 19px;
+  left: 18%;
+  -webkit-transform: translateX(190%) translateY(-30%) scale(0);
+          transform: translateX(190%) translateY(-30%) scale(0);
+}
+
+.input_wrapper .is_unchecked{
+  width: 18px;
+  right: 10%;
+  -webkit-transform: translateX(0) translateY(-30%) scale(1);
+          transform: translateX(0) translateY(-30%) scale(1);
+}
+
+/* Checked State */
+.input_wrapper input[type="checkbox"]:checked{
+  background: #007bff;
+}
+
+.input_wrapper input[type="checkbox"]:checked:after{
+  left: calc(100% - 37px);
+}
+
+.input_wrapper input[type="checkbox"]:checked + .is_checked{
+  -webkit-transform: translateX(0) translateY(-30%) scale(1);
+          transform: translateX(0) translateY(-30%) scale(1);
+}
+
+.input_wrapper input[type="checkbox"]:checked ~ .is_unchecked{
+  -webkit-transform: translateX(-190%) translateY(-30%) scale(0);
+          transform: translateX(-190%) translateY(-30%) scale(0);
+}
+
+/* Switch 4 Specific Style End */
+
+/* -------------------------------------- */
+/* MODIFICACION BG-DARK PARA MENU SISTEMA */
+
+/*  NAVBAR COLOR */
+.bg-dark {
+  background-color: #343a40 !important; }
+
+  /*  TEXT TITLE MENU COLOR */
+  .navbar-dark .navbar-brand {
+    color: rgb(250, 250, 250); }
+    /*  ACTIVE TEXT TITLE MENU COLOR */
+    .navbar-dark .navbar-brand:hover, .navbar-dark .navbar-brand:focus {
+      color: rgb(175, 175, 175); }
+  
+  /*  TEXT MENU COLOR */
+  .navbar-dark .navbar-nav .nav-link {
+    color: rgb(212, 212, 212); }
+
+    /*  HOVER TEXT MENU COLOR */
+    .navbar-dark .navbar-nav .nav-link:hover, .navbar-dark .navbar-nav .nav-link:focus {
+      color: rgb(255, 255, 255); }
+
+    /*  DISABLE TEXT MENU COLOR */
+    .navbar-dark .navbar-nav .nav-link.disabled {
+      color: rgba(255, 255, 255, 0.2); }
+  
+  /*  ACTIVE TEXT COLOR */
+  .navbar-dark .navbar-nav .show > .nav-link,
+  .navbar-dark .navbar-nav .active > .nav-link,
+  .navbar-dark .navbar-nav .nav-link.show,
+  .navbar-dark .navbar-nav .nav-link.active {
+    color: rgb(255, 208, 208); }
+
+/*  INTER LINES COLOR */
+.navbar .navbar-nav .nav-item {
+  border-bottom: 1px solid rgb(49, 49, 49);
+}
+
+/*  HOVER ITEM COLOR */
+.navbar .navbar-nav .nav-link:hover {
+  background-color: rgb(73, 78, 83);
+  transition: 0.4s ease;
+}
+
+/*  ACTIVE ITEM COLOR */
+.navbar .navbar-nav .nav-link.active {
+  background-color: #0a9739;
+}
+/*  NAVBAR COLOR */
+
+/* IMPORTANTE: LIMPIAR LA CACHE DEL NAVEGADOR PARA QUE LOS CAMBIOS SURTAN EFECTO */
+
+/* MODIFICACION BG-DARK PARA MENU SISTEMA */
+/* -------------------------------------- */
